@@ -18,7 +18,15 @@ if (!app.Environment.IsDevelopment())
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
-app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages: true);
+app.UseStatusCodePages(async statusCodeContext =>
+{
+    var ctx = statusCodeContext.HttpContext;
+    if (ctx.Response.StatusCode == 404)
+    {
+        var isEn = ctx.Request.Path.StartsWithSegments("/en");
+        ctx.Response.Redirect(isEn ? "/en/not-found" : "/not-found");
+    }
+});
 app.UseHttpsRedirection();
 app.UseRequestLocalization(options =>
 {
