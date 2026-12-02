@@ -18,4 +18,7 @@
   <data name="About_Location" xml:space="preserve"><value>Location</value></data>
   <data name="About_Citizenship" xml:space="preserve"><value>Citizenship</value></data>
   <data name="About_Languages" xml:space="preserve"><value>Languages</value></data>
+  <data name="NotFound_Title" xml:space="preserve"><value>Page Not Found</value></data>
+  <data name="NotFound_Message" xml:space="preserve"><value>The page you're looking for doesn't exist or may have been moved.</value></data>
+  <data name="NotFound_Back" xml:space="preserve"><value>Go to Home Page</value></data>
 </root>
