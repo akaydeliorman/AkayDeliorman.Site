@@ -89,8 +89,15 @@ section:last-child {
 .about-avatar {
     width: 180px;
     height: 180px;
-    border-radius: 50%;
+    border-radius: var(--radius);
     object-fit: cover;
+    margin-top: 0.5rem;
+}
+.about-header {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin-bottom: 2rem;
 }
 .hero-links {
     display: flex;
