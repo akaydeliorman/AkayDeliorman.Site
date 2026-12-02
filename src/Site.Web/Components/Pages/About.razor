@@ -4,23 +4,27 @@
 
 <PageTitle>@L["Nav_About"] | Akay Deliorman</PageTitle>
 
-<h1>@L["Nav_About"]</h1>
-@if (!string.IsNullOrEmpty(SiteContent.Profile.PhotoUrl))
-{
-    <img src="@SiteContent.Profile.PhotoUrl" class="about-avatar" alt="Akay Deliorman" />
-}
-<p>@SiteContent.Profile.Summary.Text()</p>
-
-<h2>@L["About_Location"]</h2>
-<p>@SiteContent.Profile.Location.Text()</p>
-
-<h2>@L["About_Citizenship"]</h2>
-<p>@SiteContent.Profile.Citizenship.Text()</p>
-
-<h2>@L["About_Languages"]</h2>
-<ul>
-    @foreach (var language in SiteContent.Profile.Languages)
+<div class="about-header">
+    @if (!string.IsNullOrEmpty(SiteContent.Profile.PhotoUrl))
     {
-        <li>@language.Text()</li>
+        <img src="@SiteContent.Profile.PhotoUrl" class="about-avatar" alt="Akay Deliorman" />
     }
-</ul>
+    <div>
+        <h1>@L["Nav_About"]</h1>
+        <p>@SiteContent.Profile.Summary.Text()</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2>@L["About_Location"]</h2>
+    <p>@SiteContent.Profile.Location.Text()</p>
+    <h2>@L["About_Citizenship"]</h2>
+    <p>@SiteContent.Profile.Citizenship.Text()</p>
+    <h2>@L["About_Languages"]</h2>
+    <ul>
+        @foreach (var language in SiteContent.Profile.Languages)
+        {
+            <li>@language.Text()</li>
+        }
+    </ul>
+</div>
