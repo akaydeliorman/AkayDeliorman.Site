@@ -107,7 +107,8 @@ public static class SiteContent
             new LocalizedText("Türkçe: Ana dil", "Turkish: Native"),
             new LocalizedText("İngilizce: B1/B2 (Orta-İleri)", "English: B1/B2 (Upper-Intermediate)"),
             new LocalizedText("Almanca: A2 (Temel)", "German: A2 (Elementary)"),
-        ]);
+        ],
+        PhotoUrl: "/images/profil.jpg");
 
     public static readonly IReadOnlyList<Experience> Experiences =
     [

@@ -5,6 +5,10 @@
 <PageTitle>@L["Nav_About"] | Akay Deliorman</PageTitle>
 
 <h1>@L["Nav_About"]</h1>
+@if (!string.IsNullOrEmpty(SiteContent.Profile.PhotoUrl))
+{
+    <img src="@SiteContent.Profile.PhotoUrl" class="about-avatar" alt="Akay Deliorman" />
+}
 <p>@SiteContent.Profile.Summary.Text()</p>
 
 <h2>@L["About_Location"]</h2>
