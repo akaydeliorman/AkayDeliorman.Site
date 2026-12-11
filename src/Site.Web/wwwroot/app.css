@@ -5,7 +5,7 @@
     --color-text: #1f2933;
     --color-muted: #5f6b7a;
     --color-border: #e3e7ec;
-    --color-accent: #2563eb;
+    --color-accent: #1d4ed8;
     --color-accent-soft: #e8efff;
     --radius: 12px;
     --max-width: 960px;
@@ -98,6 +98,12 @@ section:last-child {
     gap: 2rem;
     align-items: flex-start;
     margin-bottom: 2rem;
+}
+/* Telefonda fotoğraf üstte, metin altta (alt alta) */
+@media (max-width: 640px) {
+    .about-header {
+        flex-direction: column;
+    }
 }
 .hero-links {
     display: flex;

@@ -7,17 +7,7 @@
 }
 
 .repo-link {
-    display: inline-block;
     margin-top: 0.5rem;
-    padding: 0.35rem 0.9rem;
-    border: 1px solid var(--color-accent);
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 0.9rem;
-}
-
-.repo-link:hover {
-    background: var(--color-accent-soft);
 }
 
 /* "+6" kutucuğu: diğer etiketlerden soluk, kesik çizgili */
