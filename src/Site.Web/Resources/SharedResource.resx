@@ -21,4 +21,5 @@
   <data name="NotFound_Title" xml:space="preserve"><value>Sayfa Bulunamadı</value></data>
   <data name="NotFound_Message" xml:space="preserve"><value>Aradığın sayfa mevcut değil veya taşınmış olabilir.</value></data>
   <data name="NotFound_Back" xml:space="preserve"><value>Ana Sayfaya Dön</value></data>
+  <data name="Theme_Toggle" xml:space="preserve"><value>Temayı değiştir</value></data>
 </root>
