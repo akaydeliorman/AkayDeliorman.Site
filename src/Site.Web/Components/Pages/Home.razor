@@ -14,7 +14,11 @@
     <p class="muted location">@SiteContent.Profile.Location.Text()</p>
 
     <div class="hero-links">
-        <a class="button" href="@ContactUrl">@L["Nav_Contact"]</a>
+        @foreach (var link in SiteContent.ContactLinks)
+        {
+            <a class="button" href="@link.Url" target="@(link.Url.StartsWith("http") ? "_blank" : null)"
+               rel="noopener">@link.Label.Text()</a>
+        }
     </div>
 </section>
 
@@ -115,18 +119,6 @@
         </ul>
     </section>
 
-    <section id="contact">
-        <h2>@L["Section_Contact"]</h2>
-        <div class="hero-links">
-            @foreach (var link in SiteContent.ContactLinks)
-            {
-                <a class="button" href="@link.Url" target="@(link.Url.StartsWith("http") ? "_blank" : null)"
-                   rel="noopener">@link.Label.Text()</a>
-            }
-        </div>
-    </section>
-
 @code {
     private string ProjectsUrl => LocalizedRoutes.IsEnglish ? "/en/projects" : "/projeler";
-    private string ContactUrl => LocalizedRoutes.IsEnglish ? "/en#contact" : "/#contact";
 }
