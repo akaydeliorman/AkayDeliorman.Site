@@ -34,6 +34,6 @@ public static class LocalizedRoutes
         }
 
         // 3) Tabloda yok (ör. olmayan sayfa): diğer salonun girişine yolla.
-        return path.StartsWith("/en") ? "/" : "/en";
+        return path == "/en" || path.StartsWith("/en/") ? "/" : "/en";
     }
 }
