@@ -21,4 +21,5 @@
   <data name="NotFound_Title" xml:space="preserve"><value>Page Not Found</value></data>
   <data name="NotFound_Message" xml:space="preserve"><value>The page you're looking for doesn't exist or may have been moved.</value></data>
   <data name="NotFound_Back" xml:space="preserve"><value>Go to Home Page</value></data>
+  <data name="Theme_Toggle" xml:space="preserve"><value>Toggle theme</value></data>
 </root>
