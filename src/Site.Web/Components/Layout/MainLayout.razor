@@ -11,7 +11,6 @@
             <a href="@(HomeUrl + "#experience")">@L["Nav_Experience"]</a>
             <a href="@(HomeUrl + "#skills")">@L["Nav_Skills"]</a>
             <NavLink href="@AboutUrl">@L["Nav_About"]</NavLink>
-            <a href="@(HomeUrl + "#contact")">@L["Nav_Contact"]</a>
         </nav>
         <button type="button" class="theme-toggle" aria-label="@L["Theme_Toggle"]" title="@L["Theme_Toggle"]">
             <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
@@ -31,7 +30,12 @@
 </main>
 
 <footer class="site-footer">
-    © 2026 Akay Deliorman
+    <span>© 2026 Akay Deliorman</span>
+    @foreach (var link in SiteContent.ContactLinks)
+    {
+        <span aria-hidden="true">·</span>
+        <a href="@link.Url" target="@(link.Url.StartsWith("http") ? "_blank" : null)" rel="noopener">@link.Label.Text()</a>
+    }
 </footer>
 
 <div id="blazor-error-ui" data-nosnippet>

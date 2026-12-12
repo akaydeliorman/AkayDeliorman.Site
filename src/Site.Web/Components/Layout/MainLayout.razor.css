@@ -112,11 +112,24 @@ main {
 }
 
 .site-footer {
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
     padding: 1.5rem 1rem;
     color: var(--color-muted);
     font-size: 0.9rem;
     border-top: 1px solid var(--color-border);
+}
+
+/* Footer'daki iletişim linkleri: soluk, üzerine gelince mavi */
+.site-footer a {
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--color-accent);
 }
 /* Üst menünün yapışık kalmasını engelliyor. nav kısmı ise menü linklerini alt satıra indirme işlemini gerçekleştiriyor.*/
 @media (max-width: 640px) {
